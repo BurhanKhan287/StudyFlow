@@ -1,0 +1,41 @@
+# Build outputs
+/build/
+/cmake-build-*/
+
+# vcpkg installed packages (keep vcpkg.json)
+/vcpkg_installed/
+
+# SQLite databases and journals
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Compiled binaries and debug artifacts
+*.exe
+*.dll
+*.obj
+*.o
+*.ilk
+*.pdb
+*.pch
+*.lib
+*.exp
+*.idb
+*.ipch
+
+# Visual Studio / editor state
+.vs/
+.vscode/ipch/
+.vscode/*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
